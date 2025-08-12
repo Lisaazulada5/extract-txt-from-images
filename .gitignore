@@ -1,0 +1,33 @@
+data/
+
+# Ignorar archivos .csv
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.tiff
+* venv/
+# Ignorar entornos virtuales
+venv/
+.env/
+
+# Ignorar imágenes
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.tiff
+
+# Ignorar CSV y otros datos
+*.csv
+*.tsv
+
+# Ignorar cualquier carpeta donde guardes imágenes
+ocr_fotos/
+
+# Ignorar archivos temporales
+__pycache__/
+*.pyc
